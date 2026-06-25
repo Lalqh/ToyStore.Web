@@ -1,0 +1,15 @@
+body{
+    background:#f5f5f5;
+}
+
+.card{
+    border:none;
+}
+
+.card img{
+    object-fit:cover;
+}
+
+.navbar{
+    margin-bottom:25px;
+}
